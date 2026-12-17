@@ -1,17 +1,14 @@
-# The parrot has since been promoted to navigator. Send help.
-import os
+# Two hours late, but the excuse arrived fashionably on time.
+from pathlib import Path
 
-TEXT = (
-    "Sorry I'm two hours late — my neighbor's parrot escaped into my car, "
-    "learned my GPS voice, and rerouted me to three pet stores before I noticed."
-)
+ENTRY_TEXT = "Sorry I'm two hours late: my train stopped for a lost toddler, I helped find her mum, then discovered my own stop had been two stations behind me all along."
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT + "\n")
+def emit_entry() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY_TEXT + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    emit_entry()
