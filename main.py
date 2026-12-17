@@ -1,10 +1,9 @@
-# The goldfish, Sprint, now attends standup and owns the roadmap.
+# The parrot has since been promoted to navigator. Send help.
 import os
 
 TEXT = (
-    "Sorry I'm two hours late - the elevator stopped between floors, and "
-    "by the time security freed us I'd taught six strangers our Q3 roadmap "
-    "and adopted a goldfish."
+    "Sorry I'm two hours late — my neighbor's parrot escaped into my car, "
+    "learned my GPS voice, and rerouted me to three pet stores before I noticed."
 )
 
 
